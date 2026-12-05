@@ -38,6 +38,7 @@
 - [R](#r)
 - [Ruby](#ruby)
 - [Rust](#rust)
+- [SCSS](#scss)
 - [SWIG](#swig)
 - [Sage](#sage)
 - [Shell](#shell)
@@ -86,6 +87,8 @@
 
 ## C++ 
 
+- [OSGeo/PROJ](https://github.com/OSGeo/PROJ) - PROJ - Cartographic Projections and Coordinate Transformations Library
+- [geographiclib/geographiclib](https://github.com/geographiclib/geographiclib) - Main repository for GeographicLib
 - [skeeto/elfeed2](https://github.com/skeeto/elfeed2) - The Elfeed feed reader experience without Emacs
 - [selfpatch/ros2_medkit](https://github.com/selfpatch/ros2_medkit) - ros2_medkit - diagnostics gateway for ROS 2 robots. Faults, live data, operations, scripts, locking, triggers, and OTA updates via REST API. No SSH, no custom tooling.
 - [facebookresearch/faiss](https://github.com/facebookresearch/faiss) - A library for efficient similarity search and clustering of dense vectors.
@@ -287,6 +290,7 @@
 
 ## Emacs Lisp 
 
+- [emacs-rime/rimel](https://github.com/emacs-rime/rimel) - 基于 liberime 的轻量级 Emacs Rime 输入法
 - [donovan-ratefison/tadidy](https://github.com/donovan-ratefison/tadidy) - Your Org agenda as a 2D platform game in Emacs. Each move is a real Org command, and Org stays the only source of truth.
 - [joaotavora/breadcrumb](https://github.com/joaotavora/breadcrumb) - Emacs headerline indication of where you are in a large project
 - [szymonwilczek/au-themes](https://github.com/szymonwilczek/au-themes) - Calm, low-glare themes for Emacs
@@ -630,6 +634,7 @@
 
 ## Lua 
 
+- [kchen0x/rime-crane](https://github.com/kchen0x/rime-crane) - 凇鹤拼音 —— Rime 简体中文输入法方案，整合了雾凇拼音和小鹤双拼/音形方案的拼音输入法。
 - [saghen/blink.cmp](https://github.com/saghen/blink.cmp) - Performant, batteries-included completion plugin for Neovim
 - [Mintimate/oh-my-rime](https://github.com/Mintimate/oh-my-rime) - The Simple Config Template Of Rime By Mintimate.
 - [NvChad/NvChad](https://github.com/NvChad/NvChad) - Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.
@@ -659,6 +664,7 @@
 
 ## Makefile 
 
+- [kahowang/FAST_LIO_SAM](https://github.com/kahowang/FAST_LIO_SAM) - Front_end : fastlio2  Back_end : lio_sam
 - [kickingvegas/elisp-for-python](https://github.com/kickingvegas/elisp-for-python) - Elisp Cheatsheet for Python Programmers
 
 ## OCaml 
@@ -794,7 +800,7 @@
 - [facebookresearch/nevergrad](https://github.com/facebookresearch/nevergrad) - A Python toolbox for performing gradient-free optimization
 - [hku-sail/FASTER](https://github.com/hku-sail/FASTER) - [NeurIPS 2026] FASTER: Rethinking Real-Time Flow VLAs
 - [innovator-zero/piper-aio](https://github.com/innovator-zero/piper-aio) - An imitation learning stack for AgileX Piper arms and Cobot Magic systems—covering the full pipeline from hardware bring-up and teleop data collection to replay, LeRobot conversion, and policy inferen
-- [skild-ai/steel](https://github.com/skild-ai/steel) - A lightweight, scaleable rigid-body physics solver
+- [skild-ai/steel](https://github.com/skild-ai/steel) - An agent-friendly, scaleable rigid-body physics solver
 - [srl-ethz/fishsim](https://github.com/srl-ethz/fishsim) - A simple stateless fluid model for underwater swimmers in MuJoCo with training pipeline and sim-to-real matching.
 - [srl-ethz/diffPD_sim2real](https://github.com/srl-ethz/diffPD_sim2real) - Sim-to-real benchmarking of differentiable projective dynamics on soft robots.
 - [jeffffffli/HybrIK](https://github.com/jeffffffli/HybrIK) - Official code of "HybrIK: A Hybrid Analytical-Neural Inverse Kinematics Solution for 3D Human Pose and Shape Estimation", CVPR 2021
@@ -1079,7 +1085,7 @@
 - [QwenLM/Qwen-VL](https://github.com/QwenLM/Qwen-VL) - The official repo of Qwen-VL (通义千问-VL) chat & pretrained large vision language model proposed by Alibaba Cloud.
 - [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers) - A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations
 - [verl-project/verl](https://github.com/verl-project/verl) - verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) - PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms.
 - [vwxyzjn/cleanrl](https://github.com/vwxyzjn/cleanrl) - High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly features (PPO, DQN, C51, DDPG, TD3, SAC, PPG)
 - [deepseek-ai/DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder) - DeepSeek Coder: Let the Code Write Itself
@@ -1214,6 +1220,10 @@
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn.
 - [rizsotto/Bear](https://github.com/rizsotto/Bear) - Generate compile_commands.json for any C or C++ build
 - [sharkdp/fd](https://github.com/sharkdp/fd) - A simple, fast and user-friendly alternative to 'find'
+
+## SCSS 
+
+- [jax-ml/scaling-book](https://github.com/jax-ml/scaling-book) - Home for "How To Scale Your Model", a short blog-style textbook about scaling LLMs on TPUs
 
 ## SWIG 
 
