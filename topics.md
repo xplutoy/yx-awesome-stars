@@ -1453,6 +1453,8 @@
 
 ## others 
 
+- [KEKE046/mlir-tutorial](https://github.com/KEKE046/mlir-tutorial) - Hands-On Practical MLIR Tutorial
+- [rpng/MINS](https://github.com/rpng/MINS) - An efficient and robust multisensor-aided inertial navigation system with online calibration that is capable of fusing IMU, camera, LiDAR, GPS/GNSS, and wheel sensors. Use cases: VINS/VIO, GPS-INS, LI
 - [kchen0x/rime-crane](https://github.com/kchen0x/rime-crane) - 凇鹤拼音 —— Rime 简体中文输入法方案，整合了雾凇拼音和小鹤双拼/音形方案的拼音输入法。
 - [emacs-rime/rimel](https://github.com/emacs-rime/rimel) - 基于 liberime 的轻量级 Emacs Rime 输入法
 - [jax-ml/scaling-book](https://github.com/jax-ml/scaling-book) - Home for "How To Scale Your Model", a short blog-style textbook about scaling LLMs on TPUs
