@@ -292,6 +292,8 @@
 
 ## Emacs Lisp 
 
+- [Thysrael/markdown-ts-appear](https://github.com/Thysrael/markdown-ts-appear) - Reveal Markdown source at point and preview math in Emacs markdown-ts-mode
+- [bbatsov/prelude](https://github.com/bbatsov/prelude) - Prelude is an enhanced Emacs 29.1+ distribution that should make your experience with Emacs both more pleasant and more powerful.
 - [tbanel/uniline](https://github.com/tbanel/uniline) - Draw ─◀UNICODE diagrams▶─ within ─◀your texts▶─ in Emacs
 - [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) - LispM Agent: AI agents that run inside GNU Emacs, the chat an org document, the tools Elisp. The heart of LispM, an AI agent harness built on GNU Emacs and the ideas of the Lisp Machine.
 - [emacs-rime/rimel](https://github.com/emacs-rime/rimel) - 基于 liberime 的轻量级 Emacs Rime 输入法
@@ -796,6 +798,8 @@
 
 ## Python 
 
+- [autonomousvision/unimatch](https://github.com/autonomousvision/unimatch) - [TPAMI'23] Unifying Flow, Stereo and Depth Estimation
+- [haofeixu/gmflow](https://github.com/haofeixu/gmflow) - [CVPR'22 Oral] GMFlow: Learning Optical Flow via Global Matching
 - [HypothesisWorks/hypothesis](https://github.com/HypothesisWorks/hypothesis) - The property-based testing library for Python
 - [RobertTLange/evosax](https://github.com/RobertTLange/evosax) - Evolution Strategies in JAX 🦎
 - [CyberAgentAILab/cmaes](https://github.com/CyberAgentAILab/cmaes) - Python library for CMA Evolution Strategy.
@@ -1190,6 +1194,7 @@
 
 ## Rust 
 
+- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents
 - [optuna/kurobako](https://github.com/optuna/kurobako) - A black-box optimization benchmark tool
 - [liuchong/femacs](https://github.com/liuchong/femacs) - An editor project that rewrites and accelerates Emacs in Rust.
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
