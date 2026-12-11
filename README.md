@@ -62,6 +62,7 @@
 
 ## C 
 
+- [emacs-gfx/emacs-gfx](https://github.com/emacs-gfx/emacs-gfx) - Emacs GFX (EGFX) monorepo — hardware-accelerated GPU graphics engine (Metal / D3D11 / Vulkan), native OS view containers, C/Rust ABI, and native GUI apps for GNU Emacs 29.1+
 - [darnstrom/daqp](https://github.com/darnstrom/daqp) - A dual active-set algorithm for convex quadratic programming
 - [rombrew/phobia](https://github.com/rombrew/phobia) - Phobia Motor Controller
 - [facebookresearch/GeoRT](https://github.com/facebookresearch/GeoRT) - Geometric Retargeting A Principled, Ultrafast Neural Hand Retargeting Algorithm
@@ -293,6 +294,9 @@
 
 ## Emacs Lisp 
 
+- [astoff/jit-spell](https://github.com/astoff/jit-spell) - Just-in-time spell checking for Emacs
+- [astoff/minimail](https://github.com/astoff/minimail) - Simple, non-blocking IMAP email client for Emacs
+- [anticomputer/age.el](https://github.com/anticomputer/age.el) - Transparent age encryption support for Emacs modeled after EPG/EPA
 - [redguardtoo/fastctags](https://github.com/redguardtoo/fastctags) - Navigate&complete code with ctags
 - [sczi/opencode.el](https://github.com/sczi/opencode.el) - Emacs interface to OpenCode v2
 - [hlissner/emacs-solaire-mode](https://github.com/hlissner/emacs-solaire-mode) - If only certain buffers could be so grossly incandescent.
@@ -1196,6 +1200,7 @@
 
 ## Ruby 
 
+- [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - API Documentation Browser
 - [d12frosted/homebrew-emacs-plus](https://github.com/d12frosted/homebrew-emacs-plus) - Emacs Plus formulae for the Homebrew package manager
 
 ## Rust 
