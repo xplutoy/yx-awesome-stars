@@ -298,12 +298,14 @@
 
 ## Emacs Lisp 
 
+- [axelf4/hotfuzz](https://github.com/axelf4/hotfuzz) - 🚓 Fuzzy Emacs completion style
+- [jojojames/dired-sidebar](https://github.com/jojojames/dired-sidebar) - Sidebar for Emacs leveraging Dired
 - [yurii-tov/emacs-hermes](https://github.com/yurii-tov/emacs-hermes) - 
 - [dnouri/pilish](https://github.com/dnouri/pilish) - The ergonomic agent harness for Emacs.
 - [steveyegge/efrit](https://github.com/steveyegge/efrit) - A native elisp coding agent running in Emacs
 - [jamescherti/terminal-colors.el](https://github.com/jamescherti/terminal-colors.el) - Apply color schemes to your Emacs terminal: vterm, eat, term, and ansi-color
 - [jcs-emacs/jcs-emacs](https://github.com/jcs-emacs/jcs-emacs) - Emacs configuration works across all OSs
-- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-16
+- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-17
 - [chenyanming/paw](https://github.com/chenyanming/paw) - Emacs Annotation and Language Learning tool.
 - [emacsorphanage/god-mode](https://github.com/emacsorphanage/god-mode) - Minor mode for God-like command entering
 - [Prgebish/flash](https://github.com/Prgebish/flash) - Flash-style navigation for Emacs — jump to any location with search labels
@@ -320,8 +322,9 @@
 - [Thysrael/markdown-ts-appear](https://github.com/Thysrael/markdown-ts-appear) - Reveal Markdown source at point and preview math in Emacs markdown-ts-mode
 - [bbatsov/prelude](https://github.com/bbatsov/prelude) - Prelude is an enhanced Emacs 29.1+ distribution that should make your experience with Emacs both more pleasant and more powerful.
 - [tbanel/uniline](https://github.com/tbanel/uniline) - Draw ─◀UNICODE diagrams▶─ within ─◀your texts▶─ in Emacs
-- [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) - LispM Agent: AI agents that run inside GNU Emacs, the chat an org document, the tools Elisp. The heart of LispM, an AI agent harness built on GNU Emacs and the ideas of the Lisp Machine.
+- [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) - LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp and MCP tools, TODO approvals, git memory, and multi-agent bus.
 - [emacs-rime/rimel](https://github.com/emacs-rime/rimel) - 基于 liberime 的轻量级 Emacs Rime 输入法
+- [femacs/femacs](https://github.com/femacs/femacs) - An editor project that rewrites and accelerates Emacs in Rust.
 - [donovan-ratefison/tadidy](https://github.com/donovan-ratefison/tadidy) - Your Org agenda as a 2D platform game in Emacs. Each move is a real Org command, and Org stays the only source of truth.
 - [joaotavora/breadcrumb](https://github.com/joaotavora/breadcrumb) - Emacs headerline indication of where you are in a large project
 - [szymonwilczek/au-themes](https://github.com/szymonwilczek/au-themes) - Calm, low-glare themes for Emacs
@@ -1128,7 +1131,7 @@
 - [QwenLM/Qwen-VL](https://github.com/QwenLM/Qwen-VL) - The official repo of Qwen-VL (通义千问-VL) chat & pretrained large vision language model proposed by Alibaba Cloud.
 - [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers) - A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations
 - [verl-project/verl](https://github.com/verl-project/verl) - verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) - PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms.
 - [vwxyzjn/cleanrl](https://github.com/vwxyzjn/cleanrl) - High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly features (PPO, DQN, C51, DDPG, TD3, SAC, PPG)
 - [deepseek-ai/DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder) - DeepSeek Coder: Let the Code Write Itself
@@ -1234,7 +1237,6 @@
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents
 - [optuna/kurobako](https://github.com/optuna/kurobako) - A black-box optimization benchmark tool
-- [femacs/femacs](https://github.com/femacs/femacs) - An editor project that rewrites and accelerates Emacs in Rust.
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
 - [alvr-org/ALVR](https://github.com/alvr-org/ALVR) - Stream VR games from your PC to your headset via Wi-Fi
