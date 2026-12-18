@@ -298,6 +298,7 @@
 
 ## Emacs Lisp 
 
+- [jjba23/bragi.el](https://github.com/jjba23/bragi.el) - Docstring and comment enhancement system for Emacs (Javadoc, KDoc, Javascript, Rust, Scheme, Elisp, Python, more)
 - [axelf4/hotfuzz](https://github.com/axelf4/hotfuzz) - 🚓 Fuzzy Emacs completion style
 - [jojojames/dired-sidebar](https://github.com/jojojames/dired-sidebar) - Sidebar for Emacs leveraging Dired
 - [yurii-tov/emacs-hermes](https://github.com/yurii-tov/emacs-hermes) - 
@@ -305,7 +306,7 @@
 - [steveyegge/efrit](https://github.com/steveyegge/efrit) - A native elisp coding agent running in Emacs
 - [jamescherti/terminal-colors.el](https://github.com/jamescherti/terminal-colors.el) - Apply color schemes to your Emacs terminal: vterm, eat, term, and ansi-color
 - [jcs-emacs/jcs-emacs](https://github.com/jcs-emacs/jcs-emacs) - Emacs configuration works across all OSs
-- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-17
+- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-18
 - [chenyanming/paw](https://github.com/chenyanming/paw) - Emacs Annotation and Language Learning tool.
 - [emacsorphanage/god-mode](https://github.com/emacsorphanage/god-mode) - Minor mode for God-like command entering
 - [Prgebish/flash](https://github.com/Prgebish/flash) - Flash-style navigation for Emacs — jump to any location with search labels
@@ -709,6 +710,7 @@
 
 ## Others 
 
+- [heynoodles/orga-desktop](https://github.com/heynoodles/orga-desktop) - A friendly Org-mode Editor. No Emacs required.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - A collection of MCP servers.
 - [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) - The paper list of "Memory in the Age of AI Agents: A Survey"
 - [ZhibanpandaRobot/mozi_hardware](https://github.com/ZhibanpandaRobot/mozi_hardware) - This repository provides hardware and mechanical design files for the Arduino UNO Q carrier board, including schematics, EasyEDA projects, BOM, assembly drawings, and 3D models.
