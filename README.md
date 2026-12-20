@@ -298,6 +298,8 @@
 
 ## Emacs Lisp 
 
+- [catppuccin/emacs](https://github.com/catppuccin/emacs) - 🍄 Soothing pastel theme for Emacs
+- [vidjuheffex/quiver](https://github.com/vidjuheffex/quiver) - DrRacket-style semantic arrows for Emacs
 - [Ergus/gtags-mode](https://github.com/Ergus/gtags-mode) - Gnu Global integration for emacs as simple as possible with TRAMP support.
 - [jjba23/bragi.el](https://github.com/jjba23/bragi.el) - Docstring and comment enhancement system for Emacs (Javadoc, KDoc, Javascript, Rust, Scheme, Elisp, Python, more)
 - [axelf4/hotfuzz](https://github.com/axelf4/hotfuzz) - 🚓 Fuzzy Emacs completion style
@@ -307,7 +309,7 @@
 - [steveyegge/efrit](https://github.com/steveyegge/efrit) - A native elisp coding agent running in Emacs
 - [jamescherti/terminal-colors.el](https://github.com/jamescherti/terminal-colors.el) - Apply color schemes to your Emacs terminal: vterm, eat, term, and ansi-color
 - [jcs-emacs/jcs-emacs](https://github.com/jcs-emacs/jcs-emacs) - Emacs configuration works across all OSs
-- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-19
+- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-20
 - [chenyanming/paw](https://github.com/chenyanming/paw) - Emacs Annotation and Language Learning tool.
 - [emacsorphanage/god-mode](https://github.com/emacsorphanage/god-mode) - Minor mode for God-like command entering
 - [Prgebish/flash](https://github.com/Prgebish/flash) - Flash-style navigation for Emacs — jump to any location with search labels
@@ -583,7 +585,7 @@
 
 ## JavaScript 
 
-- [fan-ziqi/robot_viewer](https://github.com/fan-ziqi/robot_viewer) - 
+- [fan-ziqi/robot_viewer](https://github.com/fan-ziqi/robot_viewer) - Robot Viewer is a web-based 3D viewer for robot models and scenes. Built on top of Three.js, it provides an intuitive interface for visualizing, editing, and simulating robots directly in the browser 
 - [leeoniya/uPlot](https://github.com/leeoniya/uPlot) - 📈 A small, fast chart for time series, lines, areas, ohlc & bars
 - [Open-X-Humanoid/BICMap](https://github.com/Open-X-Humanoid/BICMap) - A WebGL-based robotics map visualization SDK for SLAM maps, point clouds, 3D models, and robot navigation.
 - [ImChong/Robotics_Notebooks](https://github.com/ImChong/Robotics_Notebooks) - 机器人技术栈知识库，配有学习路线和交互式知识图谱。 / A robotics engineering wiki with learning paths and an interactive knowledge graph.
@@ -834,6 +836,7 @@
 
 ## Python 
 
+- [vale981/flashtex.el](https://github.com/vale981/flashtex.el) - Real-time latex rendering for emacs using https://github.com/flash-tex/flashtex
 - [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) - A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.
 - [the-dual-space/pymoo](https://github.com/the-dual-space/pymoo) - NSGA2, NSGA3, R-NSGA3, MOEAD, Genetic Algorithms (GA), Differential Evolution (DE), CMAES, PSO
 - [Rhoban/bam](https://github.com/Rhoban/bam) - Identify and simulate extended friction models for servo-actuators
@@ -1237,6 +1240,10 @@
 
 ## Rust 
 
+- [Wilfred/difftastic](https://github.com/Wilfred/difftastic) - a structural diff that understands syntax 🟥🟩
+- [matthart1983/netwatch](https://github.com/matthart1983/netwatch) - Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.
+- [gitkb/meta](https://github.com/gitkb/meta) - Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [uutils/diffutils](https://github.com/uutils/diffutils) - Drop-in replacement of diffutils in Rust
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents
@@ -1347,6 +1354,7 @@
 
 ## Vim Script 
 
+- [jamescherti/lightvim](https://github.com/jamescherti/lightvim) - The Efficient Vim/Neovim Configuration (vimrc, init.vim...)
 - [lymslive/vimllearn](https://github.com/lymslive/vimllearn) - A book for VimL Script language
 - [kana/vim-textobj-user](https://github.com/kana/vim-textobj-user) - Vim plugin: Create your own text objects
 - [junegunn/vim-plug](https://github.com/junegunn/vim-plug) - :hibiscus: Minimalist Vim Plugin Manager
