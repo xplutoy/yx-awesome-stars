@@ -299,6 +299,8 @@
 
 ## Emacs Lisp 
 
+- [dacap/keyfreq](https://github.com/dacap/keyfreq) - Track Emacs commands frequency
+- [mrkkrp/modalka](https://github.com/mrkkrp/modalka) - Modal editing your way
 - [trevarj/emacs.d](https://github.com/trevarj/emacs.d) - My minimal emacs config
 - [rlister/org-present](https://github.com/rlister/org-present) - Ultra-minimalist presentation minor-mode for Emacs org-mode.
 - [bigbuger/tldr-capf](https://github.com/bigbuger/tldr-capf) - Auto Complete shell command, by tldr, inside emacs
@@ -306,6 +308,7 @@
 - [LionyxML/auto-dark-emacs](https://github.com/LionyxML/auto-dark-emacs) - Auto-Dark-Emacs is an auto changer between 2 themes, dark/light, following MacOS, Linux or Windows Dark Mode settings
 - [LionyxML/lemacs](https://github.com/LionyxML/lemacs) - The LEmacs Emacs config - Same experience, both on TUI and GUI
 - [catppuccin/emacs](https://github.com/catppuccin/emacs) - 🍄 Soothing pastel theme for Emacs
+- [vale981/flashtex.el](https://github.com/vale981/flashtex.el) - Real-time latex rendering for emacs using https://github.com/flash-tex/flashtex
 - [vidjuheffex/quiver](https://github.com/vidjuheffex/quiver) - DrRacket-style semantic arrows for Emacs
 - [Ergus/gtags-mode](https://github.com/Ergus/gtags-mode) - Gnu Global integration for emacs as simple as possible with TRAMP support.
 - [jjba23/bragi.el](https://github.com/jjba23/bragi.el) - Docstring and comment enhancement system for Emacs (Javadoc, KDoc, Javascript, Rust, Scheme, Elisp, Python, more)
@@ -316,7 +319,7 @@
 - [steveyegge/efrit](https://github.com/steveyegge/efrit) - A native elisp coding agent running in Emacs
 - [jamescherti/terminal-colors.el](https://github.com/jamescherti/terminal-colors.el) - Apply color schemes to your Emacs terminal: vterm, eat, term, and ansi-color
 - [jcs-emacs/jcs-emacs](https://github.com/jcs-emacs/jcs-emacs) - Emacs configuration works across all OSs
-- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-22
+- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-23
 - [chenyanming/paw](https://github.com/chenyanming/paw) - Emacs Annotation and Language Learning tool.
 - [emacsorphanage/god-mode](https://github.com/emacsorphanage/god-mode) - Minor mode for God-like command entering
 - [Prgebish/flash](https://github.com/Prgebish/flash) - Flash-style navigation for Emacs — jump to any location with search labels
@@ -333,7 +336,7 @@
 - [Thysrael/markdown-ts-appear](https://github.com/Thysrael/markdown-ts-appear) - Reveal Markdown source at point and preview math in Emacs markdown-ts-mode
 - [bbatsov/prelude](https://github.com/bbatsov/prelude) - Prelude is an enhanced Emacs 29.1+ distribution that should make your experience with Emacs both more pleasant and more powerful.
 - [tbanel/uniline](https://github.com/tbanel/uniline) - Draw ─◀UNICODE diagrams▶─ within ─◀your texts▶─ in Emacs
-- [LispMachineLab/lispm](https://github.com/LispMachineLab/lispm) - LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp and MCP tools, TODO approvals, git memory, and multi-agent bus.
+- [LispMachineLab/lispm-agent](https://github.com/LispMachineLab/lispm-agent) - LispM Agent: an Emacs Lisp AI agent harness and Emacs-native agent runtime inside GNU Emacs. Org-mode context, Elisp and MCP tools, TODO approvals, git memory, and multi-agent bus.
 - [emacs-rime/rimel](https://github.com/emacs-rime/rimel) - 基于 liberime 的轻量级 Emacs Rime 输入法
 - [femacs/femacs](https://github.com/femacs/femacs) - An editor project that rewrites and accelerates Emacs in Rust.
 - [donovan-ratefison/tadidy](https://github.com/donovan-ratefison/tadidy) - Your Org agenda as a 2D platform game in Emacs. Each move is a real Org command, and Org stays the only source of truth.
@@ -725,7 +728,7 @@
 
 ## Others 
 
-- [heynoodles/orga-desktop](https://github.com/heynoodles/orga-desktop) - A friendly Org-mode Editor. No Emacs required.
+- [heynoodles/orga-desktop](https://github.com/heynoodles/orga-desktop) - A friendly Org-mode editor for Windows. Plain-text notes, outlines and task management. No Emacs required.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - A collection of MCP servers.
 - [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) - The paper list of "Memory in the Age of AI Agents: A Survey"
 - [ZhibanpandaRobot/mozi_hardware](https://github.com/ZhibanpandaRobot/mozi_hardware) - This repository provides hardware and mechanical design files for the Arduino UNO Q carrier board, including schematics, EasyEDA projects, BOM, assembly drawings, and 3D models.
@@ -848,7 +851,6 @@
 
 ## Python 
 
-- [vale981/flashtex.el](https://github.com/vale981/flashtex.el) - Real-time latex rendering for emacs using https://github.com/flash-tex/flashtex
 - [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) - A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.
 - [the-dual-space/pymoo](https://github.com/the-dual-space/pymoo) - NSGA2, NSGA3, R-NSGA3, MOEAD, Genetic Algorithms (GA), Differential Evolution (DE), CMAES, PSO
 - [Rhoban/bam](https://github.com/Rhoban/bam) - Identify and simulate extended friction models for servo-actuators
