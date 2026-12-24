@@ -299,6 +299,11 @@
 
 ## Emacs Lisp 
 
+- [casouri/lunarymacs](https://github.com/casouri/lunarymacs) - Moon-based Emacs configuration.
+- [Gleek/agent-shell-consult](https://github.com/Gleek/agent-shell-consult) - Project-grouped completing-read switcher for agent-shell buffers
+- [astoff/elspell](https://github.com/astoff/elspell) - Hunspell-compatible spell checker in pure Emacs Lisp
+- [jyp/dante](https://github.com/jyp/dante) - 
+- [jyp/cmap](https://github.com/jyp/cmap) - emacs: do at point
 - [dacap/keyfreq](https://github.com/dacap/keyfreq) - Track Emacs commands frequency
 - [mrkkrp/modalka](https://github.com/mrkkrp/modalka) - Modal editing your way
 - [trevarj/emacs.d](https://github.com/trevarj/emacs.d) - My minimal emacs config
@@ -319,7 +324,7 @@
 - [steveyegge/efrit](https://github.com/steveyegge/efrit) - A native elisp coding agent running in Emacs
 - [jamescherti/terminal-colors.el](https://github.com/jamescherti/terminal-colors.el) - Apply color schemes to your Emacs terminal: vterm, eat, term, and ansi-color
 - [jcs-emacs/jcs-emacs](https://github.com/jcs-emacs/jcs-emacs) - Emacs configuration works across all OSs
-- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-23
+- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2026-12-24
 - [chenyanming/paw](https://github.com/chenyanming/paw) - Emacs Annotation and Language Learning tool.
 - [emacsorphanage/god-mode](https://github.com/emacsorphanage/god-mode) - Minor mode for God-like command entering
 - [Prgebish/flash](https://github.com/Prgebish/flash) - Flash-style navigation for Emacs — jump to any location with search labels
@@ -671,7 +676,6 @@
 - [ray-project/llm-applications](https://github.com/ray-project/llm-applications) - A comprehensive guide to building RAG-based LLM applications for production.
 - [langgptai/LangGPT](https://github.com/langgptai/LangGPT) - LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-promp
 - [udlbook/udlbook](https://github.com/udlbook/udlbook) - Understanding Deep Learning - Simon J.D. Prince
-- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API
 - [google/neural-tangents](https://github.com/google/neural-tangents) - Fast and Easy Infinite Neural Networks in Python
 - [mml-book/mml-book.github.io](https://github.com/mml-book/mml-book.github.io) - Companion webpage to the book "Mathematics For Machine Learning"
 - [probml/pml-book](https://github.com/probml/pml-book) - "Probabilistic Machine Learning" - a book series by Kevin Murphy
@@ -1029,7 +1033,7 @@
 - [mit-han-lab/vlash](https://github.com/mit-han-lab/vlash) - [IROS 2026] Real-Time VLAs via Future-state-aware Asynchronous Inference.
 - [OpenBMB/SimpleNav](https://github.com/OpenBMB/SimpleNav) - SimpleNav: A simple, unified, reproducible, and extensible framework for navigation VLA research.
 - [LeCAR-Lab/SPI-Active](https://github.com/LeCAR-Lab/SPI-Active) - Official Implementation of "Sampling-Based System Identification with Active Exploration for Legged Robot Sim2Real Learning"
-- [iit-DLSLab/sim2real-robot-identification](https://github.com/iit-DLSLab/sim2real-robot-identification) - A joints calibration routine for quadrupeds and manipulators to facilitate sim-to-real transfer from isaaclab and mujoco to real robots
+- [iit-DLSLab/sim2real-robot-identification](https://github.com/iit-DLSLab/sim2real-robot-identification) - A system identification routine for quadrupeds and manipulators to facilitate sim-to-real transfer from isaaclab and mujoco to real robots
 - [Yyshadow/openpi-RLT](https://github.com/Yyshadow/openpi-RLT) - openpi-RLT is an openpi-based real-robot RL system with RL-token-guided action refinement.
 - [iit-DLSLab/get-up-isaaclab](https://github.com/iit-DLSLab/get-up-isaaclab) - An IsaacLab env for the quadruped get-up task, with support for multiple quadruped robots, sim-to-sim, and sim-to-real pipelines
 - [pypose/pypose](https://github.com/pypose/pypose) - A library for differentiable robotics on manifolds.
@@ -1218,6 +1222,7 @@
 - [pypa/pipx](https://github.com/pypa/pipx) - Install and Run Python Applications in Isolated Environments
 - [QwenLM/Qwen](https://github.com/QwenLM/Qwen) - The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Group.
 - [d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh) - 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。
+- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API
 - [morsoli/llm-books](https://github.com/morsoli/llm-books) - 利用LLM构建应用实践笔记
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - The agent engineering platform.
 - [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) - Project documentation with Markdown.
@@ -1254,6 +1259,7 @@
 
 ## Rust 
 
+- [openai/codex](https://github.com/openai/codex) - Coding agent that runs in your terminal
 - [Wilfred/difftastic](https://github.com/Wilfred/difftastic) - a structural diff that understands syntax 🟥🟩
 - [matthart1983/netwatch](https://github.com/matthart1983/netwatch) - Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.
 - [gitkb/meta](https://github.com/gitkb/meta) - Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.
