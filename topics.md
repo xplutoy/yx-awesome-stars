@@ -1593,6 +1593,8 @@
 
 ## others 
 
+- [kn66/rounded-ui](https://github.com/kn66/rounded-ui) - 
+- [emacsattic/d2-ts-mode](https://github.com/emacsattic/d2-ts-mode) - Tree-sitter support for D2
 - [peng-zhihui/Ctrl-FOC-Lite](https://github.com/peng-zhihui/Ctrl-FOC-Lite) - 
 - [sampsyo/cs6120](https://github.com/sampsyo/cs6120) - advanced compilers
 - [xdslproject/xdsl](https://github.com/xdslproject/xdsl) - A Python compiler design toolkit.
@@ -1640,7 +1642,7 @@
 - [mintty/wsltty](https://github.com/mintty/wsltty) - Mintty as a terminal for Bash on Ubuntu on Windows / WSL
 - [msys2/msys2.github.io](https://github.com/msys2/msys2.github.io) - The MSYS2 homepage
 - [uutils/diffutils](https://github.com/uutils/diffutils) - Drop-in replacement of diffutils in Rust
-- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2027-01-01
+- [emacs-straight/hyperbole](https://github.com/emacs-straight/hyperbole) - Mirror of the hyperbole package from GNU ELPA, current as of 2027-01-02
 - [chenyanming/paw](https://github.com/chenyanming/paw) - Emacs Annotation and Language Learning tool.
 - [Prgebish/flash](https://github.com/Prgebish/flash) - Flash-style navigation for Emacs — jump to any location with search labels
 - [hsaliak/emagent](https://github.com/hsaliak/emagent) - Chat with ACP coding agents in Emacs Org buffers
